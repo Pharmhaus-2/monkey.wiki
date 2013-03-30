@@ -6,6 +6,7 @@ For starters, read the monkey manual entry on mojo, if you get to this bit, you 
 
 The following app will verify that Monkey is configured to work on the platform you are targetting and that the logging command Print produces visible output:
 
+```monkey
 	Import mojo
 	
 	Class MyApp Extends App
@@ -18,6 +19,7 @@ The following app will verify that Monkey is configured to work on the platform 
 	Function Main()
 		New MyApp
 	End
+```
 
 The three primary methods of the App class come with caveats:
 
