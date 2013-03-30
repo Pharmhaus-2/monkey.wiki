@@ -1,0 +1,1 @@
+A growing number of Monkey programmers are available for both help and encouragement at the [MonkeyCoder forums](http://www.monkeycoder.co.nz/Community/forums.php).
