@@ -3,4 +3,4 @@
 [[monkey/docs/html/img/monkey64.png|alt=alt text]]
 
 
-![monkey logo 2](/monkey/docs/html/img/monkey64.png)
+![monkey logo 2](monkey/docs/html/img/monkey64.png)
