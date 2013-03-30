@@ -4,7 +4,7 @@ To begin, read the monkey manual entry on mojo, if you get to this bit, you are 
 
 > Mojo functions should not be called until your application's OnCreate method is called. This means you cannot initialize global variables with values returned by mojo functions such as MilliSecs - you must instead initialize such variables in your application's OnCreate method or later.
 
-The following app will verify that Monkey is configured to work on the platform you are targetting:
+The following app will verify that Monkey is configured to work on the platform you are targetting and that the logging command Print produces visible output:
 
 	Import mojo
 	
