@@ -1,4 +1,4 @@
-If you are building an app in Monkey you can begin by defining a class that extends the mojo app. 
+If you are building an app in Monkey you can begin by extending the mojo App Class. 
 
 To begin, read the monkey manual entry on mojo, if you get to this bit, you are on the right page:
 
