@@ -1,6 +1,6 @@
 # intro
 
-* [What Is Monkey?](https://github.com/blitz-research/monkey/wiki/What-Is-Monkey%3F)
+* [What Is Monkey?](What Is Monkey)?
 * Where can I get help from a [Monkey Coder](monkeycoder)?
 * [Where to start?](https://github.com/blitz-research/monkey/wiki/Where-To-Start)
 * [What directives where?](https://github.com/blitz-research/monkey/wiki/Monkey-Directives)
