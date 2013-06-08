@@ -12,7 +12,7 @@ All objects also have a virtual mark() method which contains translator generate
 
 A complete garbage collection cycle involves the folowing:
 
-1) First, all root objects are moved to the QUEUED list. Root objects are objects that are either assigned to global variables or, in the case of GC_MODE 2, objects that are assigned to local variables.
+# First, all root objects are moved to the QUEUED list. Root objects are objects that are either assigned to global variables or, in the case of GC_MODE 2, objects that are assigned to local variables.
 
 2) While the QUEUED list is not empty, an object is popped off the front of the QUEUED list, moved to the MARKED list and its mark() method is called. This may result in more objects being added to the QUEUED list, and/or more objects being moved directly to the MARKED list.
 
