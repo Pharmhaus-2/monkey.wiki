@@ -1,6 +1,6 @@
 OK, a quick rundown on the Monkey C++ GC system:
 
-Monkey's C++ GC is incremental, but not generational, ie: all objects must be visited before a sweep can occur and garbage collected.
+Monkey's C++ GC is incremental, but not generational, ie: all objects must be visited before a sweep can occur and garbage collected. GC overhead is O(N), where N is the number of bytes allocated.
 
 GC works in 2 modes; GC_MODE 1, where GC occurs after each OnCreate, OnUpdate etc, or GC_MODE 2, where GC occurs every object allocation.
 
