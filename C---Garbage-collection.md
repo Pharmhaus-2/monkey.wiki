@@ -8,7 +8,7 @@ All objects include a header which contains: a succ/pred node for linking the ob
 
 Objects are always in one of 4 lists: UNMARKED, MARKED, QUEUED or FREE. Objects in the UNMARKED list have not yet be marked, and may be elligble for garbage collection. Objects in the MARKED list have been fully marked and are therefore 'live'. Objects in the QUEUED list have been marked, but their 'children' (ie: fields) have not yet been. Objects in the FREE list are garbage and are incrementally released/destroyed as new objects are allocated. Newly created objects are placed in the UNMARKED list.
 
-All objects also have a virtual mark() method which contains translator generated code that marks child objects, ie: object fields. In general, child objects are marked by moving them to the QUEUED list, but may also be marked by moving them directly to the MARKED list in some cases.
+All objects also have a virtual mark() method which contains translator generated code that marks child objects, ie: object fields. In general, unmarked child objects are marked by moving them to the QUEUED list, but may also be marked by moving them directly to the MARKED list in some cases.
 
 A complete garbage collection cycle involves the folowing:
 
