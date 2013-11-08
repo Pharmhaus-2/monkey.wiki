@@ -5,6 +5,7 @@
 * [Where to start?](https://github.com/blitz-research/monkey/wiki/Where-To-Start)
 * [What directives where?](https://github.com/blitz-research/monkey/wiki/Monkey-Directives)
 * [Can Monkey make 3D games?](https://github.com/adamredwoods/minib3d-monkey)
+* Available IDEs for Monkey: [Ted(included with pro)](http://www.monkeycoder.co.nz/Store/_index_.php), [Jungle IDE](http://www.jungleide.com/), [Jump IDE](http://nvgamepad.com/jumpide.php), [Mollusk](http://www.grudlux.com/mollusk/), [Sublime for Monkey](https://github.com/gingerbeardman/monkey.sublime)
 
 # mojo
 
