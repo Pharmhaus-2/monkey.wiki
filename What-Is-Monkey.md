@@ -1,4 +1,4 @@
-Monkey is a programming language designed for primates and computers. Specifically, Monkey is a combination of a language syntax and language translator.
+Monkey, or more specifically named Monkey X, is a programming language designed for cross-platform programming. Specifically, Monkey is a combination of a language syntax and language translator.
 
 Monkey code is easy to read, clean with a pleasing modern programming design.
 
