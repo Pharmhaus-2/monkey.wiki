@@ -15,3 +15,4 @@
 * [AutoFit module: using virtual resolution to fit a screen onto different resolution displays.](http://www.monkeycoder.co.nz/Community/posts.php?topic=1500)
 * [Box2D: a 2d physics module ported specifically to Monkey.] (https://code.google.com/p/monkeybox2d/)
 * [My game is not running smooth/stuttering at 60fps, what can I do?] (http://monkeycoder.co.nz/Community/posts.php?topic=7734)
+* [How do I check variable types at run-time?] (http://monkeycoder.co.nz/Community/posts.php?topic=7685)
